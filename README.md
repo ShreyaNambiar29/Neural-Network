@@ -1,4 +1,4 @@
-# Neural-Networks-
+# Neural Networks 
 
 This repository contains a collection of Neural Network experiments implemented using Python, NumPy, TensorFlow, and Keras. These experiments are designed to demonstrate both fundamental concepts and real-world applications of Artificial Neural Networks (ANN) and Convolutional Neural Networks (CNN).
 
@@ -34,7 +34,7 @@ R² Score
 
 To execute this experiment, copy and paste the following command in your terminal:
 
-& "c:\Users\Devraj Singh\OneDrive\Desktop\Neural Networks\.venv\Scripts\python.exe" "c:\Users\Devraj Singh\OneDrive\Desktop\Neural Networks\AG Price prediction using ANN\Agriculture using ANN.py"
+& "c:\Users\shreya\OneDrive\Desktop\Neural Networks\.venv\Scripts\python.exe" "c:\Users\shreya\OneDrive\Desktop\Neural Networks\AG Price prediction using ANN\Agriculture using ANN.py"
 
 🔹 5. MNIST Digit Classification using ANN
 Implemented image classification using ANN
