@@ -82,5 +82,5 @@ They also highlight the importance of data quality and model design in achieving
 
 👨‍💻 Author
 
-Devraj Singh
+Shreya Narayanan 
 BCA Student | Neural Networks Practical
